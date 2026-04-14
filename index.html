@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        *{
+            box-sizing: border-box;
+            padding: 0px;
+            margin: 0px;
+            text-decoration: none;
+        }
+        html{
+            scroll-behavior: smooth;
+        }
+        :root{
+            --text-color:#fff;
+            --first-bg-color:#191f36;
+            --second-bg-color:#262b40;
+            --btn-color:#59b2f4;
+        }
+        .header{
+            display: flex;
+            justify-content: space-between;
+            min-width: 100vw;
+            background-color: var(--first-bg-color);
+            padding: 1rem 9%;
+            border: 2px solid white;
+            position: fixed;
+        }
+        .header a{
+            color: var(--text-color);
+        }
+        .navbar{
+            display: flex;
+            justify-content: space-around;
+            width: 45%;
+        }
+        .logo{
+            font-weight: 700;
+            font-size: 1.9rem;
+        }
+        .navbar a{
+            font-weight: 800;
+            font-size: 1rem;
+        }
+        .home{
+            display: flex;
+            justify-content: space-around;
+            min-height: 100vh;
+            padding: 8rem 10% 4rem;
+            background-color: var(--second-bg-color);
+            color: var(--text-color);
+        }
+        .home-img img{
+            width: 20vw;
+            height: 45vh;
+            border-radius: 50%;
+            animation: Floateimage 2s ease-in-out 2s infinite;
+        }
+        @keyframes Floateimage{
+            0%{
+                transform: translateY(0);
+            }
+            50%{
+                transform: translateY(2rem);
+            }
+        }
+        .home-content h2{
+            font-size: 2.2rem;
+            font-weight: 800;
+        }
+        .home-content h2 span{
+            color: var(--btn-color);
+        }
+        .home-content h1{
+            font-weight: 700;
+            margin-bottom: 1.9rem;
+            color:darkturquoise;
+        }
+        .home-content p{
+            font-weight: 500;
+            margin-bottom: 1.5rem;
+        }
+        .social{
+            display: flex;
+            gap: 2rem;
+        }
+        .social a{
+            border: 0.2rem solid var(--btn-color);
+            border-radius: 50%;
+            padding: 0.7rem;
+            color: var(--btn-color);
+            height: 3rem;
+            margin-bottom: 2rem;
+        }
+        .social a:hover{
+            background-color: var(--btn-color);
+            color: var(--second-bg-color);
+            box-shadow: 0 0 3rem var(--btn-color);
+        }
+        .btn{
+            background-color: var(--first-bg-color);
+            padding: 0.7rem 2rem;
+            border-radius: 4rem;
+            box-shadow: 0 0 2rem var(--btn-color);
+            font-weight: 600;
+        }
+        .btn:hover{
+            box-shadow: none;
+        }
+        .about{
+    display:flex;
+    align-items:center;
+    gap:60px;
+    background-color: var(--second-bg-color);
+}
+
+.about img{
+    width:300px;
+    border-radius:20px;
+    border:3px solid #4db8ff;
+    justify-content: center;
+}
+
+.about-text h1{
+    font-size:40px;
+    color: var(--text-color);
+}
+
+.about-text span{
+    color:#4db8ff;
+}
+
+.about-text h3{
+    margin:10px 0;
+    color: var(--btn-color);
+}
+
+.about-text p{
+    margin:20px 0;
+    line-height:1.6;
+    color: var(--text-color);
+}
+
+.btn{
+    padding:10px 25px;
+    background:#4db8ff;
+    border:none;
+    border-radius:20px;
+    color:#fff;
+    cursor:pointer;
+    box-shadow:0 0 15px #4db8ff;
+}
+.services{
+    padding-top: 8rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    background-color: var(--first-bg-color);
+    color: var(--text-color);
+}
+.heading{
+    font-size: 2.5rem;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+.heading span{
+    color: var(--btn-color);
+}
+.service-content{
+    display: flex;
+    width: 80%;
+    gap: 5rem;
+    justify-content: center;
+}
+.service-items{
+    background-color: var(--second-bg-color);
+    padding: 2rem;
+    text-align: center;
+    border-radius: 1rem;
+    transition: 0.4s ease;
+    display: flex;
+    flex-direction: column;
+}
+.service-items:hover{
+    outline: 2px solid var(--btn-color);
+}
+.service-items i{
+    font-size: 3rem;
+    color: var(--btn-color);
+    margin-bottom: 1rem;
+}
+.service-items h2{
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+.service-items p{
+    flex-grow: 1;
+    margin-bottom: 2rem;
+    line-height: 1.5rem;
+}
+.skills{
+    padding-top: 8rem;
+    text-align: center;
+    color: var(--text-color);
+    background-color: var(--first-bg-color);
+    min-height: 100vh;
+}
+.skills h1{
+    margin-bottom: 3rem;
+}
+.skills-content{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    width: 80%;
+    gap: 6rem;
+    margin: auto;
+}
+.bars{
+    margin-bottom: 2rem;
+    position: relative;
+}
+.bars h3{
+    font-size: 1rem;
+    margin-bottom: 0.3rem;
+    text-align: left;
+}
+.bars span{
+    float: right;
+    margin-top: -1.2rem;
+    color: var(--btn-color);
+}
+.light-bar{
+    background-color: var(--text-color);
+    height: 0.5rem;
+    border-radius: 0.5rem;
+    margin-top: 0.5rem;
+}
+.btn-bar{
+    background-color: var(--btn-color);
+    height: 0.5rem;
+    margin-top: -0.5rem;
+    border-radius: 0.5rem;
+}
+.java{
+    width: 70%;
+}
+.SpringBoot{
+    width: 50%;
+}
+.sql{
+    width: 70%;
+}
+.c{
+    width: 50%;
+}
+.html{
+    width: 90%;
+}
+.css{
+    width: 60%;
+}
+.Js{
+    width: 30%;
+}
+.Tailwindcss{
+    width: 30%;
+}
+
+
+
+    /* Contact Section */
+        .contact{
+        background-color: var(--first-bg-color);
+            padding:50px 80px;
+            text-align:center;
+        }
+
+        .contact h1{
+            font-size:40px;
+            margin-bottom:40px;
+        }
+
+        .contact h1 span{
+            color:#38bdf8;
+        }
+
+        .contact-form{
+            background-color: var(--first-bg-color);
+            max-width:900px;
+            margin:auto;
+        }
+
+        .input-box{
+            display:flex;
+            justify-content:space-between;
+            margin-bottom:20px;
+            gap:20px;
+        }
+
+        .input-box input{
+            width:100%;
+            padding:15px;
+            border:none;
+            outline:none;
+            background:#1e293b;
+            border-radius:10px;
+            color:#fff;
+            font-size:16px;
+        }
+
+        textarea{
+            width:100%;
+            height:200px;
+            padding:15px;
+            border:none;
+            outline:none;
+            background:#1e293b;
+            border-radius:10px;
+            color:#fff;
+            font-size:16px;
+            resize:none;
+            margin-bottom:25px;
+        }
+
+        /* Button */
+        .btn{
+            padding:15px 40px;
+            border:none;
+            border-radius:30px;
+            font-size:18px;
+            cursor:pointer;
+            background:#38bdf8;
+            color:#000;
+            transition:0.3s;
+            box-shadow:0 0 20px #38bdf8;
+        }
+
+        .btn:hover{
+            background:#0ea5e9;
+            box-shadow:0 0 30px #38bdf8;
+        }
+
+        /* Responsive */
+        @media(max-width:768px){
+            .input-box{
+                flex-direction:column;
+            }
+
+            header{
+                flex-direction:column;
+                gap:10px;
+            }
+        }
+    </style>
+</head>
+<body>
+</head>
+<body>
+    <header class="header">
+        <a href="" class="logo">Portfolio</a>
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Service</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+
+
+
+
+
+
+    <section  class="home" id="home">
+        <div class="home-content">
+            <h2>Hlo I am </h2>
+            <h1>Sarath kumar  M</h1>
+            <h2>And <span>I am a FUll Stack Developer</span></h2>
+            <p>I am a Full Stack Developer with a strong foundation in  frontend technologies. I have experience building responsive web applications, developing REST APIs, and working with databases. I am passionate about writing clean code, solving real-world problems, and continuously improving my skills through projects and learning new technologies.</p>
+            <div class="social">
+                <a href="">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+                <a href="">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+            </div>
+            <a href="" class="btn">Download</a>
+        </div>
+        <div class="home-img">
+             <img src="sarath profile 1.jpeg">
+        </div>
+    </section>
+
+
+
+
+
+
+<section class="about" id="about">
+    <img src="sarath profile 1.jpeg" alt="profile">
+    <div class="about-text">
+        <h1>About <span>Me</span></h1>
+        <h3>Full Stack Developer</h3>
+        <p>I am a Full Stack Developer with a strong foundation in  frontend technologies. I have experience building responsive web applications, developing REST APIs, and working with databases. I am passionate about writing clean code, solving real-world problems, and continuously improving my skills through projects and learning new technologies.</p>
+        <button class="btn">Read More</button>
+    </div>
+</section>
+
+
+
+
+
+
+
+<section class="services" id="services">
+        <h1 class="heading">My <span>Services</span></h1>
+        <div class="service-content">
+            <div class="service-items">
+                <i class="fa-solid fa-code"></i>
+                <h2>Web Development</h2>
+                <p>Web development is the process of creating and maintaining websites and web applications that run on the internet. It involves two main parts: front-end development, which focuses on the design, layout, and user interface using technologies like HTML, CSS, and JavaScript, and back-end development, which handles the server, database, and application logic using languages such as Java, Python, or Node.js. Web development ensures that websites are responsive, interactive, and user-friendly, enabling users to access information and services efficiently across different devices and platforms.</p>
+                <a href="" class="btn">Readmore</a>
+            </div>
+            <div class="service-items">
+                <i class="fa-solid fa-database"></i>
+                <h2>Database Development</h2>
+                <p>Database development is the process of designing, creating, and managing structured data systems that store and organize information efficiently. It involves defining tables, relationships, and constraints, as well as writing queries using SQL to insert, update, retrieve, and delete data. Database developers work with systems like MySQL, Oracle, and MongoDB to ensure data integrity, security, and performance. Proper database development helps applications run smoothly by enabling fast data access, reducing redundancy, and supporting reliable data management for various software systems.</p>
+                <a href="" class="btn">Readmore</a>
+            </div>
+            <div class="service-items">
+                <i class="fa-brands fa-java"></i>
+                <h2>Java Developer</h2>
+                <p>A Java developer is a software professional who specializes in building applications using the Java programming language. They develop a wide range of software, including web applications, desktop programs, and enterprise-level systems, using tools and frameworks like Spring and Hibernate. Java developers are responsible for writing clean, efficient code, debugging issues, and ensuring application performance and security. They often work with databases, APIs, and cloud technologies to create scalable and reliable solutions, making Java one of the most widely used languages in the software industry.</p>
+                <a href="" class="btn">Readmore</a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+    
+    <section class="skills" id="skills">
+        <h1>My Skills</h1>
+        <div class="skills-content">
+            <div>
+                <div class="bars">
+                    <h3>Java</h3>
+                    <span>70%</span>
+                    <div class="light-bar"></div>
+                    <div class="btn-bar java"></div>
+                </div>
+                <div class="bars">
+                    <h3>SpringBoot</h3>
+                    <span>50%</span>
+                    <div class="light-bar"></div>
+                    <div class="btn-bar SpringBoot"></div>
+                </div>
+                <div class="bars">
+                    <h3>sql</h3>
+                    <span>70%</span>
+                    <div class="light-bar"></div>
+                    <div class="btn-bar sql"></div>
+                </div>
+                <div class="bars">
+                <h3>c</h3>
+                    <span>50%</span>
+                    <div class="light-bar"></div>
+                    <div class="btn-bar c"></div>
+                </div>
+            </div>
+
+
+
+
+
+
+
+            <div>
+            <div class="bars">
+                <h3>html</h3>
+                <span>90%</span>
+                <div class="light-bar"></div>
+                <div class="btn-bar html"></div>
+            </div>
+            <div class="bars">
+                <h3>css</h3>
+                <span>60%</span>
+                <div class="light-bar"></div>
+                <div class="btn-bar css"></div>
+            </div>
+            <div class="bars">
+                <h3>Js</h3>
+                <span>30%</span>
+                <div class="light-bar"></div>
+                <div class="btn-bar Js"></div>
+            </div>
+            <div class="bars">
+                <h3>Tailwindcss</h3>
+                <span>30%</span>
+                <div class="light-bar"></div>
+                <div class="btn-bar Tailwindcss"></div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+
+
+
+
+
+     <section class="contact" id="contact">
+        <h1>Contact <span>Me</span></h1>
+
+        <form class="contact-form">
+            <div class="input-box">
+                <input type="text" placeholder="Enter Your Name">
+                <input type="email" placeholder="Enter Your Email">
+            </div>
+
+            <div class="input-box">
+                <input type="text" placeholder="Enter Your Mobile">
+                <input type="text" placeholder="Enter Email Subject">
+            </div>
+
+            <textarea placeholder="Your Message"></textarea>
+
+            <button type="submit" class="btn">Send Messages</button>
+        </form>
+    </section>
+</body>
+</html>
+
+
+
+
+
+
+
